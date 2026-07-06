@@ -1,0 +1,1404 @@
+/* ======================================================
+   COURSE ENROLLMENT PORTAL
+   APP.CSS - PART 1
+   Global + Login + Register
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+html,
+body{
+    width:100%;
+    min-height:100%;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(10, 25, 47, 0.82), rgba(10, 25, 47, 0.82)),
+url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+/* =========================
+        LOGIN PAGE
+========================= */
+
+.login-page,
+.login-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.overlay{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.25);
+
+}
+
+/* =========================
+      LOGIN CARD
+========================= */
+
+.login-card,
+.login-box{
+
+    width:560px;
+
+    background:#111827;
+
+    border-radius:24px;
+
+    padding:50px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.45);
+
+}
+
+.login-card h1{
+
+    text-align:center;
+
+    font-size:36px;
+
+    margin-bottom:15px;
+
+    color:#ffffff;
+
+}
+
+.login-card h2,
+.login-box h2{
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:30px;
+
+    font-size:28px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:#d1d5db;
+
+    margin-bottom:30px;
+
+    font-size:17px;
+
+}
+
+/* =========================
+         INPUTS
+========================= */
+
+.login-card input,
+.login-box input,
+.login-box select,
+input,
+select{
+
+    width:100%;
+
+    padding:15px 18px;
+
+    margin-bottom:18px;
+
+    background:#1f2937;
+
+    color:white;
+
+    border:1px solid #374151;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+input::placeholder{
+
+    color:#9ca3af;
+
+}
+
+input:focus,
+select:focus{
+
+    outline:none;
+
+    border:1px solid #64748b;
+
+    background:#273549;
+
+}
+
+/* =========================
+          BUTTONS
+========================= */
+
+button{
+
+    background:#1e293b;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:12px;
+
+    padding:14px;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    background:#334155;
+
+}
+
+/* =========================
+     HOME BUTTONS
+========================= */
+
+.button-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:30px;
+
+}
+
+.button-group button{
+
+    width:100%;
+
+    height:54px;
+
+    font-size:17px;
+
+}
+
+/* =========================
+   LOGIN / BACK BUTTONS
+========================= */
+
+.button-row{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:12px;
+
+}
+
+.button-row button{
+
+    width:170px;
+
+    height:52px;
+
+}
+
+/* =========================
+      REGISTER PAGE
+========================= */
+
+.login-box{
+
+    text-align:center;
+
+}
+
+.login-box button{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.login-box h2{
+
+    margin-bottom:30px;
+
+}
+
+.login-box input{
+
+    margin-bottom:20px;
+
+}
+
+/* =========================
+     SMALL ANIMATION
+========================= */
+
+.login-card,
+.login-box{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ======================================================
+   APP.CSS - PART 2
+   Layout + Sidebar + Dashboard
+====================================================== */
+
+/* =========================
+        MAIN LAYOUT
+========================= */
+
+.admin-layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* =========================
+         SIDEBAR
+========================= */
+
+.sidebar{
+
+    width:270px;
+
+    background:#08111f;
+
+    padding:35px 22px;
+
+    border-right:1px solid rgba(255,255,255,.08);
+
+    box-shadow:6px 0 25px rgba(0,0,0,.45);
+
+    display:flex;
+    flex-direction:column;
+}
+
+.sidebar h2{
+
+    color:#ffffff;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    letter-spacing:1px;
+
+}
+
+.sidebar a,
+.sidebar button{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:100%;
+
+    height:52px;
+
+    margin-bottom:16px;
+
+    background:#1e293b;
+
+    color:#f8fafc;
+
+    text-decoration:none;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    font-size:15px;
+
+    font-weight:500;
+}
+
+.sidebar a:hover,
+.sidebar button:hover{
+
+    background:#334155;
+
+    transform:translateX(4px);
+
+}
+
+.sidebar button{
+
+    margin-top:18px;
+
+}
+
+/* =========================
+        MAIN CONTENT
+========================= */
+
+.main-content{
+
+    flex:1;
+
+    padding:45px;
+
+    overflow:auto;
+
+}
+
+/* =========================
+      DASHBOARD PANEL
+========================= */
+
+.dashboard-page,
+.user-dashboard{
+
+    background:#111827;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:24px;
+
+    padding:45px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+}
+
+/* =========================
+      PAGE HEADER
+========================= */
+
+.dashboard-header{
+
+    margin-bottom:35px;
+
+}
+
+.dashboard-header h1,
+.user-dashboard h1{
+
+    color:#ffffff;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.dashboard-header p,
+.user-dashboard p{
+
+    color:#cbd5e1;
+
+    font-size:17px;
+
+    line-height:1.6;
+
+}
+
+/* =========================
+     DASHBOARD CARDS
+========================= */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+.dashboard-card,
+.card-box{
+
+    background:#1a2436;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+    text-align:center;
+
+}
+
+.dashboard-card:hover,
+.card-box:hover{
+
+    transform:translateY(-6px);
+
+    background:#22314a;
+
+}
+
+.dashboard-card h3,
+.card-box h3{
+
+    color:#dbe4ee;
+
+    font-size:18px;
+
+    margin-bottom:18px;
+
+    font-weight:600;
+
+}
+
+.dashboard-card p,
+.card-box p{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+/* =========================
+      WELCOME BOX
+========================= */
+
+.welcome-box{
+
+    margin-top:35px;
+
+    background:#1a2436;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.welcome-box h2{
+
+    color:white;
+
+    margin-bottom:15px;
+
+    font-size:28px;
+
+}
+
+.welcome-box p{
+
+    color:#d1d5db;
+
+    line-height:1.7;
+
+}
+
+/* =========================
+      PAGE TITLE
+========================= */
+
+.page-title{
+
+    font-size:34px;
+
+    color:white;
+
+    margin-bottom:30px;
+
+    font-weight:700;
+
+}
+/* ======================================================
+   APP.CSS - PART 3
+   Tables + Forms + Buttons + Responsive
+====================================================== */
+
+/* =========================
+          PAGE CARD
+========================= */
+
+.page-card{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+    margin-bottom:30px;
+}
+
+/* =========================
+          FORM ROWS
+========================= */
+
+.form-group,
+.row{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.form-group input,
+.form-group select,
+.row input,
+.row select{
+    flex:1;
+    min-width:220px;
+}
+
+/* =========================
+            INPUTS
+========================= */
+
+input,
+select{
+
+    width:100%;
+
+    padding:15px 18px;
+
+    background:#1f2937;
+
+    color:#ffffff;
+
+    border:1px solid #374151;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    transition:all .25s ease;
+
+}
+
+input::placeholder{
+    color:#9ca3af;
+}
+
+select{
+    cursor:pointer;
+}
+
+input:focus,
+select:focus{
+
+    outline:none;
+
+    border-color:#64748b;
+
+    background:#273549;
+
+    box-shadow:0 0 0 3px rgba(100,116,139,.2);
+
+}
+
+/* =========================
+            TABLE
+========================= */
+
+table{
+
+    width:100%;
+
+    margin-top:25px;
+
+    border-collapse:collapse;
+
+    background:#111827;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+thead{
+
+    background:#1e293b;
+
+}
+
+th{
+
+    color:#ffffff;
+
+    padding:18px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    text-align:center;
+
+}
+
+td{
+
+    padding:18px;
+
+    color:#e5e7eb;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,.06);
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:#1f2937;
+
+}
+
+/* =========================
+         MAIN BUTTON
+========================= */
+
+.main-btn{
+
+    background:#1e293b;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px 28px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.main-btn:hover{
+
+    background:#334155;
+
+}
+
+/* =========================
+      ACTION BUTTONS
+========================= */
+
+.edit-btn,
+.delete-btn{
+
+    background:#1f2937;
+
+    color:#f1f5f9;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:10px;
+
+    padding:10px 18px;
+
+    margin:0 6px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.edit-btn:hover,
+.delete-btn:hover{
+
+    background:#334155;
+
+}
+
+/* =========================
+      SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#334155;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#475569;
+}
+
+/* =========================
+      RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+    .admin-layout{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        border-right:none;
+        border-bottom:1px solid rgba(255,255,255,.08);
+    }
+
+    .main-content{
+        padding:25px;
+    }
+
+    .dashboard-page,
+    .user-dashboard,
+    .page-card{
+        padding:25px;
+    }
+}
+
+@media(max-width:768px){
+
+    .login-card,
+    .login-box{
+        width:92%;
+        padding:30px;
+    }
+
+    .button-row{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .button-row button{
+        width:100%;
+    }
+
+    .dashboard-header h1,
+    .user-dashboard h1{
+        font-size:30px;
+    }
+
+    .dashboard-card p,
+    .card-box p{
+        font-size:34px;
+    }
+
+    th,
+    td{
+        padding:12px;
+        font-size:14px;
+    }
+}
+
+/* =========================
+      SMOOTH ANIMATIONS
+========================= */
+
+.dashboard-card,
+.card-box,
+.page-card,
+.welcome-box,
+table{
+    animation:fadeUp .45s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* ===========================
+   ADMIN DASHBOARD
+=========================== */
+
+.dashboard-bottom{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:25px;
+    margin-top:35px;
+}
+
+.info-card{
+    background:#1a2436;
+    border-radius:18px;
+    padding:30px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.info-card h2{
+    color:white;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.info-card p{
+    color:#d1d5db;
+    line-height:1.8;
+}
+
+.info-card ul{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.info-card li{
+    margin-bottom:12px;
+    color:#f3f4f6;
+}
+
+.dashboard-card span{
+    display:block;
+    margin-top:12px;
+    color:#9ca3af;
+    font-size:14px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    color:white;
+}
+
+.summary-row strong{
+    font-size:20px;
+}
+
+.summary-note{
+    margin-top:18px;
+    color:#cbd5e1;
+    line-height:1.6;
+}
+
+hr{
+    border:none;
+    border-top:1px solid rgba(255,255,255,.08);
+    margin:20px 0;
+}
+
+@media(max-width:900px){
+
+.dashboard-bottom{
+grid-template-columns:1fr;
+}
+
+}
+
+/* ==========================
+      USER DASHBOARD
+==========================*/
+
+.user-dashboard .dashboard-card p{
+    font-size:52px;
+    margin:15px 0;
+}
+
+.user-dashboard .dashboard-card span{
+    display:block;
+    color:#cbd5e1;
+    margin-top:12px;
+    line-height:1.6;
+    font-size:15px;
+}
+
+.user-dashboard .dashboard-card{
+    min-height:220px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.user-dashboard .info-card{
+    min-height:300px;
+}
+
+.user-dashboard .info-card ul{
+    margin-top:20px;
+    padding-left:18px;
+}
+
+.user-dashboard .info-card li{
+    margin-bottom:12px;
+    color:#e5e7eb;
+}
+
+.user-dashboard .summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    color:#ffffff;
+}
+
+.user-dashboard .summary-row strong{
+    color:#ffffff;
+}
+
+.user-dashboard .summary-note{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+/* ---------- SIDEBAR HEADER ---------- */
+
+.sidebar-header{
+    text-align:center;
+    margin-bottom:40px;
+    padding-bottom:20px;
+    border-bottom:1px solid rgba(255,255,255,0.15);
+}
+
+.sidebar-header h2{
+    color:#ffffff;
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:8px;
+    letter-spacing:1px;
+}
+
+.sidebar-header p{
+    color:#cbd5e1;
+    font-size:15px;
+}
+
+.sidebar-menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.sidebar-menu a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 18px;
+    background:#1e293b;
+    color:#f8fafc;
+    border-radius:12px;
+    text-decoration:none;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.sidebar-menu a:hover{
+    background:#334155;
+    transform:translateX(6px);
+}
+
+/* Available Courses & Enrollments Page */
+
+.course-container,
+.enrollment-container {
+    background: rgba(18, 28, 45, 0.88);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+/* Page Heading */
+.course-container h2,
+.enrollment-container h2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+/* Table */
+.course-container table,
+.enrollment-container table {
+    background: rgba(255,255,255,0.08);
+}
+
+/* Table Heading */
+.course-container th,
+.enrollment-container th {
+    background: #1e293b;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Table Data */
+.course-container td,
+.enrollment-container td {
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.form-card{
+    width:550px;
+    margin:40px auto;
+    background:rgba(18,28,45,0.9);
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+.form-card h2{
+    color:white;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.form-card input{
+    margin-bottom:18px;
+}
+
+.course-details{
+    background:rgba(255,255,255,0.08);
+    padding:18px;
+    border-radius:12px;
+    margin:20px 0;
+}
+
+.course-details p{
+    color:white;
+    margin:8px 0;
+    font-size:16px;
+}
+
+.form-card button{
+    width:100%;
+}
+
+/* ---------- RECEIPT ---------- */
+
+.receipt-card{
+    width:650px;
+    margin:40px auto;
+    background:rgba(18,28,45,.96);
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+}
+
+.receipt-card h2{
+    text-align:center;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.receipt-card hr{
+    border:1px solid rgba(255,255,255,.1);
+    margin-bottom:20px;
+}
+
+.receipt-card p{
+    color:#f8fafc;
+    margin:12px 0;
+    font-size:17px;
+}
+
+.paid-text{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+/* ===========================
+   ENROLLMENT POPUP
+=========================== */
+
+.popup-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.popup-card{
+    width:500px;
+    background:#172235;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+    animation:popup .25s ease;
+}
+
+@keyframes popup{
+    from{
+        opacity:0;
+        transform:scale(.9);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.popup-card h2{
+    color:#ffffff;
+    text-align:center;
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+.popup-card p{
+    color:#dbeafe;
+    margin-bottom:15px;
+    font-size:17px;
+}
+
+.popup-card strong{
+    color:white;
+}
+
+.popup-card input,
+.popup-card select{
+    width:100%;
+    margin-top:12px;
+    margin-bottom:18px;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,.15);
+    background:#233248;
+    color:white;
+    font-size:15px;
+}
+
+.popup-card input::placeholder{
+    color:#cbd5e1;
+}
+
+.popup-card select option{
+    background:#233248;
+    color:white;
+}
+
+.popup-card .button-row{
+    display:flex;
+    gap:18px;
+    margin-top:20px;
+}
+
+.popup-card .button-row button{
+    flex:1;
+}
+
+
+/* ===========================
+   RECEIPT
+=========================== */
+
+.receipt-card{
+    width:650px;
+    margin:40px auto;
+    background:#172235;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+.receipt-card h2{
+    color:white;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.receipt-card hr{
+    border:none;
+    border-top:1px solid rgba(255,255,255,.1);
+    margin-bottom:20px;
+}
+
+.receipt-card p{
+    color:#e2e8f0;
+    margin:12px 0;
+    font-size:17px;
+}
+
+.receipt-card strong{
+    color:white;
+}
+
+.paid-text{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+.receipt-card .button-row{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+}
+
+.receipt-card button{
+    flex:1;
+}
+
+
+/* ===========================
+   PRINT RECEIPT
+=========================== */
+
+@media print{
+
+    body{
+        background:white;
+    }
+
+    .button-row{
+        display:none;
+    }
+
+    .receipt-card{
+        width:100%;
+        margin:0;
+        box-shadow:none;
+        background:white;
+        color:black;
+    }
+
+    .receipt-card h2,
+    .receipt-card strong,
+    .receipt-card p{
+        color:black;
+    }
+
+}
+/* ===========================
+   SUCCESS PAGE
+=========================== */
+
+.success-card{
+    width:500px;
+    margin:60px auto;
+    background:#172235;
+    padding:40px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+.success-icon{
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:#16a34a;
+    color:white;
+    font-size:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.success-card h2{
+    color:white;
+    margin-bottom:15px;
+}
+
+.success-card p{
+    color:#dbeafe;
+    margin-bottom:30px;
+}
